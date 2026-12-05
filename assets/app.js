@@ -26,5 +26,5 @@
   if(v('fdate'))lines.push(t[3]+': '+v('fdate'));
   if(v('fguests'))lines.push(t[4]+': '+v('fguests'));
   if(v('fmsg'))lines.push(t[5]+': '+v('fmsg'));
-  window.open('https://wa.me/212661295065?text='+encodeURIComponent(lines.join('\n')),'_blank');});}
+  /* number unconfirmed: WhatsApp send disabled */});}
 })();

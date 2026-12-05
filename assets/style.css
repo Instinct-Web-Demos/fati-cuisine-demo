@@ -158,3 +158,5 @@ html.nav-open .menu-btn i:last-child{transform:translateY(-3.3px) rotate(-45deg)
  .langs{margin-inline-start:auto}
 }
 .hero-img img{object-position:50% 68%}
+
+a[aria-disabled="true"]{pointer-events:none;opacity:.5;cursor:default}
